@@ -1,0 +1,45 @@
+<additionals>
+    <inductionLoop id="detector1" lane="e2_0" pos="113.00" file="out.xml"/>
+
+    <route id="route_1" edges="e1 e2 e1"/>
+   <route id="route_2" edges="e2 e1 e2"/>
+    
+    <rerouter id="rerouter_0" edges="e1">
+        <interval end="1e9">
+            <destProbReroute id="e2"/>
+        </interval>
+    </rerouter>
+    <rerouter id="rerouter_1" edges="e2">
+        <interval end="1e9">
+            <destProbReroute id="e1"/>
+        </interval>
+    </rerouter>
+    
+    
+   <vType id="car" type="passenger" length="5" sigma="0.1" speedDev="0.0" minGap="2.5" tau="1.0" carFollowModel="IDM" accel="1" decel="1" maxSpeed="6"/>
+    <vType id="auto" accel="1" decel="1.5" tau="1.0" minGap="2" maxSpeed="30" speedFactor="1.0" speedDev="0.1" impatience="0.5" delta="4" carFollowModel="IDM" sigma="0" laneChangeModel="LC2013" lcStrategic="1.0" lcCooperative="1.0" lcSpeedGain="1.0" lcKeepRight="1.0"/>
+    <vType id="human" accel="1" decel="1.5" tau="1.0" minGap="2" maxSpeed="30" speedFactor="1.0" speedDev="0.1" impatience="0.5" delta="4" carFollowModel="IDM" sigma="0.2" laneChangeModel="LC2013" lcStrategic="1.0" lcCooperative="1.0" lcSpeedGain="1.0" lcKeepRight="1.0"/>
+
+   <vehicle id="auto_carflow.0" type="auto" route="route_1" depart="0" departPos="0" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.0" type="human" route="route_1" depart="0" departPos="10.45" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.1" type="human" route="route_1" depart="0" departPos="20.91" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.2" type="human" route="route_1" depart="0" departPos="31.36" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.3" type="human" route="route_1" depart="0" departPos="41.82" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.4" type="human" route="route_1" depart="0" departPos="52.27" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.5" type="human" route="route_1" depart="0" departPos="62.73" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.6" type="human" route="route_1" depart="0" departPos="73.18" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.7" type="human" route="route_1" depart="0" departPos="83.64" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.8" type="human" route="route_1" depart="0" departPos="94.09" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.9" type="human" route="route_1" depart="0" departPos="104.55" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.10" type="human" route="route_2" depart="0" departPos="0" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.11" type="human" route="route_2" depart="0" departPos="10.45" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.12" type="human" route="route_2" depart="0" departPos="20.91" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.13" type="human" route="route_2" depart="0" departPos="31.36" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.14" type="human" route="route_2" depart="0" departPos="41.82" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.15" type="human" route="route_2" depart="0" departPos="52.27" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.16" type="human" route="route_2" depart="0" departPos="62.73" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.17" type="human" route="route_2" depart="0" departPos="73.18" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.18" type="human" route="route_2" depart="0" departPos="83.64" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.19" type="human" route="route_2" depart="0" departPos="94.09" departLane="0" departSpeed="0"/>
+   <vehicle id="carflow.20" type="human" route="route_2" depart="0" departPos="104.55" departLane="0" departSpeed="0"/>
+</additionals>
